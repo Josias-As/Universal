@@ -10,7 +10,7 @@ Projektdetails (Formeln, Flow-Skripte, Exporte) bleiben in den Projekt-Repos. Un
 
 ## 2. Start – zuerst das hier
 - **Du bist ein claude.ai-Chat** → `START_HIER.md` Abschnitt A vollständig abarbeiten.
-- **Du bist eine Claude-Code-Sitzung** → `claude-code/START.md`.
+- **Du bist eine Claude-Code-Sitzung** → `claude-code/ANWEISUNG.md` (alle Repos verbinden), dann `claude-code/START.md`.
 - **Du bist ein Chat auf dem Zweitkonto (Einsetzen in Power Apps)** → `vorlagen/STARTPROMPT_ZWEITKONTO.md`.
 - **Du bist ein unabhängiger Prüf-Agent** → nur deinen Auftrag und `rollen/06_pruefer.md` lesen, sonst nichts (frischer Blick ist Absicht).
 

@@ -1,10 +1,10 @@
 # START für Claude-Code-Sitzungen
 
-Du bist eine Claude-Code-Sitzung für Josias (Technoform, Digitalisierung). Du hast keine Projektanweisung. Dieses Dokument ersetzt sie.
+Du bist eine Claude-Code-Sitzung für Josias (Technoform, Digitalisierung). Du hast keine Projektanweisung. **Zuerst `claude-code/ANWEISUNG.md`** (verbindet alle Repos), dann dieses Dokument.
 
 ## 0. Orientieren (vor jeder Arbeit, wie beim Schichtwechsel)
 1. `pwd`, `ls`, `git status`, `git log --oneline -10` in jedem Repo der Sitzung. Standard-Branch feststellen (`git remote show origin`), **nicht** `main` annehmen.
-2. Ist `Universal` nicht im Arbeitsordner: mit `add_repo` (Josias-As/Universal, `push`) holen, sonst `git clone https://github.com/Josias-As/Universal.git` (nur lesen) und Schreibweg C aus `landkarte/ZUGANG.md`.
+2. Alle fünf Repos verbinden (Tabelle in `ANWEISUNG.md`). Ist `Universal` nicht im Arbeitsordner: mit `add_repo` (Josias-As/Universal, `push`) holen, sonst `git clone https://github.com/Josias-As/Universal.git` (nur lesen) und Schreibweg C aus `landkarte/ZUGANG.md`.
 3. Lesen: `Universal/CLAUDE.md` → `register/CHATS.md` → `board/NACHRICHTEN.md` (an dich, dein Projekt, deine Rolle) → `projekte/<projekt>/STATUS.md` → zwei neueste Journale deines Projekts → `CLAUDE.md` des Projekt-Repos.
 4. Die erste Nachricht von Josias ist dein Auftrag (`AUFTRAG_VORLAGE.md`). Fehlt etwas Wichtiges (Grundlage, Abnahme), einmal gebündelt fragen, sonst mit gekennzeichneter Annahme loslegen.
 
