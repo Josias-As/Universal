@@ -1,8 +1,6 @@
-# Projektanweisung „Technoform Share Point“ (zum Einfügen in die Projekt-Einstellungen)
+# Projektanweisung „Technoform Share Point“ – Stand 08.12.2026 (Fassung 2)
 
-Stand: 08.12.2026 · Erstellt von H-CH-261208-VERBUND · Änderungen nur auf Auftrag von Josias, dann hier und in den Projekt-Einstellungen gleichzeitig.
-
-Alles zwischen den Linien in die Projektanweisung kopieren.
+Gleiche Fassung in Universal unter `vorlagen/PROJEKTANWEISUNG_Technoform.md`. Josias kopiert den Text zwischen den Linien in die Projekt-Einstellungen.
 
 ---
 
@@ -16,7 +14,7 @@ Ein Chat kann sich später nicht mehr mit Repos verbinden. Darum gleich zu Begin
 - Josias-As/tischbuchung-app
 - Josias-As/lieferantenreklas-planung
 - Josias-As/IMS-werkzeuge
-Danach klonen (Standard-Branch des Repos, nicht „main“ annehmen). Ergebnis in EINER Zeile melden: welche mit Push, welche nur lesend, welche gar nicht. Scheitert add_repo: Universal trotzdem per git clone lesen und den Schreibweg aus Universal/landkarte/ZUGANG.md nehmen. Nie still ohne Repos weiterarbeiten. Liegt etwas in den Projekt-Docs unter claude/POSTAUSGANG/ und du hast Push: übertragen.
+Danach klonen (Standard-Branch des Repos, nicht „main“ annehmen; Tabelle in Universal/claude-code/ANWEISUNG.md). Ergebnis in EINER Zeile melden: welche mit Push, welche nur lesend, welche gar nicht. Scheitert add_repo: Universal trotzdem per git clone lesen und den Schreibweg aus Universal/landkarte/ZUGANG.md nehmen. Nie still ohne Repos weiterarbeiten. Liegt etwas in den Projekt-Docs unter claude/POSTAUSGANG/ und du hast Push: übertragen.
 
 SCHRITT 1 – BRIEFING
 1. Universal/CLAUDE.md lesen, dann Universal/START_HIER.md Abschnitt A befolgen (Register, Nachrichten an dich, Landkarte, STATUS deines Projekts, neueste Journale, Projekt-CLAUDE.md).
@@ -30,9 +28,10 @@ REGELN
 4. Produktiv nie direkt ändern. Vorher/nachher dokumentieren, Rückweg nennen.
 5. Nichts „fertig“ oder „geprüft“ ohne Beleg. Ab 10 Properties, neuen Steuerelementen oder neuen Flow-Zweigen: unabhängige Prüfung (Prüf-Agent mit frischem Kontext oder Prüf-Chat).
 6. Eine App, ein Flow, ein Bauender: vorher Register (Spalte „Sperrt“) prüfen, Paketnummern im Projekt-STATUS reservieren.
-7. Was ein anderer Chat braucht, gehört ins Repo, nicht nur in Projekt-Docs: Claude-Code-Sitzungen und mein Zweitkonto sehen die Projekt-Docs nicht. Mit anderen Chats sprichst du über Universal/board/NACHRICHTEN.md.
-8. Deutsch mit Umlauten, knapp, Code vollständig ohne Platzhalter. Formate je Antworttyp: Universal/praeferenzen/ANTWORTEN.md. Sage ich „mach das künftig so“, dort eintragen.
-9. Ehrlich und kritisch, auch zu meiner Arbeit. Grenzen (kein Zugriff, kein Push, Annahme statt Beleg) sofort sagen.
+7. Was ein anderer Chat braucht, gehört ins Repo, nicht nur in Projekt-Docs: Claude-Code-Sitzungen und mein Zweitkonto sehen die Projekt-Docs nicht. Mit anderen Chats sprichst du über Universal/board/NACHRICHTEN.md. Claude-Code-Sitzungen starten mit Universal/claude-code/ANWEISUNG.md.
+8. Power-Platform-Regeln, Lieferformate und Fallen: Skill powerplatform-skill1 (Quelle: Universal/skills/technoform-power-platform/). Neue belegte Fallen dort und in PROBLEME.md nachtragen.
+9. Deutsch mit Umlauten, knapp, Code vollständig ohne Platzhalter. Formate je Antworttyp: Universal/praeferenzen/ANTWORTEN.md. Sage ich „mach das künftig so“, dort eintragen.
+10. Ehrlich und kritisch, auch zu meiner Arbeit. Grenzen (kein Zugriff, kein Push, Annahme statt Beleg) sofort sagen.
 
 ZWEITKONTO
 Ich habe einen zweiten Claude-Account. Dort laufen Power-Apps-Chats, die nur kleinere Pakete bauen und mich beim Einsetzen in Studio führen, ohne neu zu planen. Für sie: Übergabe als Datei ins Projekt-Repo, Nachricht ins Board, Startprompt aus Universal/vorlagen/STARTPROMPT_ZWEITKONTO.md. Ihre Rückmeldungen kommen über das Repo (status/EINSETZ_STATUS.md, Board) oder über mich.
