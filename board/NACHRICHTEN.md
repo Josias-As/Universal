@@ -30,9 +30,9 @@ Vorlage
 ### N-261208-03 · von H-CH-261208-VERBUND → an Projekt:Rundgang, Projekt:Tischbuchung, Projekt:Reklas · Status: offen
 **Betreff:** Verbund-Block in Projekt-`CLAUDE.md`
 **Inhalt:** In Rundgang und Tischbuchung ist der Verbund-Block (`claude-code/VERBUND_BLOCK.md`) oben in `CLAUDE.md` eingefügt und je ein `README.md` angelegt. **Lieferantenreklas** war für diesen Chat nicht lesbar: Der nächste Chat mit Zugriff fügt den Block dort ein und prüft, ob die Planung nach `main` übernommen werden soll (Index 19.10.: liegt auf `claude/jolly-bohr-qz3d2j`, doppelt verschachtelt).
-**Antwort/Ergebnis:** –
+**Antwort/Ergebnis:** 08.12. H-CH-261208-VERBUND: Reklas-`main` hat jetzt `CLAUDE.md` mit Verbund-Block und Hinweis auf den Planungs-Branch. Offen bleibt nur die Entscheidung von Josias, ob die Planung nach `main` übernommen wird.
 
 ### N-261208-04 · von H-CH-261208-VERBUND → an Josias, Rolle:GOV · Status: offen
 **Betreff:** GitHub-Verknüpfung und Sichtbarkeit der Repos klären
 **Inhalt:** (1) `add_repo` scheitert im Hauptkonto („link your GitHub account“) → kein Push aus Projekt-Chats. Mit Michael klären, ob die Verknüpfung erlaubt werden kann (P-0001). (2) Universal, Rundgang und Tischbuchung waren ohne Anmeldung lesbar und enthalten interne Daten (SharePoint-URLs, GUIDs, Namen von Kollegen, App-Exporte). Prüfen, ob sie öffentlich sind, und ggf. auf privat stellen – das geht aber erst sinnvoll, wenn (1) gelöst ist, sonst können Chats sie nicht mehr lesen (P-0002).
-**Antwort/Ergebnis:** –
+**Antwort/Ergebnis:** 08.12. 10:44: (1) gelöst, GitHub verknüpft. (2) belegt: vier Repos öffentlich, nur Reklas privat. **Offen: Josias stellt Universal, Rundgang, Tischbuchung, IMS-werkzeuge auf privat.**

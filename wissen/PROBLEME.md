@@ -24,18 +24,19 @@ Vorlage
 
 ---
 
-### P-0001 · add_repo: „link your GitHub account“ · alle · offen
+### P-0001 · add_repo: „link your GitHub account“ · alle · gelöst
 - **Symptom / Fehlertext:** `add_repo: link your GitHub account to let Claude access repositories — connect GitHub at https://claude.ai/customize/connectors?…`
 - **Ursache:** GitHub ist für das Hauptkonto nicht verknüpft. Laut Josias geht die Verknüpfung nicht ohne Admin (berichtet).
 - **Lösung / Workaround:** Lesen öffentlicher Repos per `git clone` klappt trotzdem. Schreiben über Weg B (Browser, GitHub-Editor) oder C (Postausgang), siehe `landkarte/ZUGANG.md`. Dauerhafte Lösung: Verknüpfung mit Michael klären.
 - **Beleg:** belegt 08.12.2026, `H-CH-261208-VERBUND`, alle fünf Repos.
+- **Nachtrag 08.12. 10:44:** Nach Verknüpfung durch Josias klappt `add_repo` mit Push für alle fünf Repos (belegt, H-CH-261208-VERBUND).
 - **Regel:** Zugang im ersten Zug prüfen und in einer Zeile melden; nie still ohne Repos arbeiten.
 - **Stichwörter:** add_repo, GitHub, push, Verbindung, Connector
 
 ### P-0002 · Repos ohne Anmeldung lesbar (Sichtbarkeit) · alle · offen
 - **Symptom:** Universal, Rundgang, Tischbuchung, IMS-werkzeuge ließen sich ohne Zugangsdaten klonen; `lieferantenreklas-planung` nicht.
-- **Ursache:** **UNSICHER**, vermutlich öffentliche Repos. Sie enthalten interne Daten (SharePoint-URLs, Listen-GUIDs, Namen von Kollegen, App-Exporte).
-- **Lösung:** Sichtbarkeit in GitHub prüfen. Auf privat stellen erst, wenn P-0001 gelöst ist, sonst können Chats nicht mehr lesen.
+- **Ursache:** **belegt 08.12. (GitHub-API):** Universal, Rundgang, Tischbuchung und IMS-werkzeuge sind **öffentlich**, nur lieferantenreklas-planung ist privat. Sie enthalten interne Daten (SharePoint-URLs, Listen-GUIDs, Namen von Kollegen, App-Exporte).
+- **Lösung:** Repos auf privat stellen (GitHub → Settings → Danger Zone → Change visibility). Seit P-0001 gelöst ist, können verbundene Chats private Repos lesen.
 - **Beleg:** belegt (Klonen) 08.12.2026, `H-CH-261208-VERBUND`.
 - **Regel:** Keine Passwörter, Personal- oder Gesundheitsdaten in Repos.
 - **Stichwörter:** öffentlich, public, privat, Sichtbarkeit, Datenschutz

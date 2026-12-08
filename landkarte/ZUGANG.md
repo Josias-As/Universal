@@ -32,6 +32,7 @@ Folge: Alles, was ein Zweitkonto-Chat braucht (Übergabe, Pakete, Status), muss 
 **Jeder Chat mit Push prüft beim Start `claude/POSTAUSGANG/`** (falls er die Projekt-Docs sieht) und überträgt Liegengebliebenes.
 
 ## 4. Bekannte Zugangsprobleme (belegt 08.12.2026, Chat `H-CH-261208-VERBUND`)
-- `add_repo` meldet „link your GitHub account“ → GitHub ist für das Hauptkonto nicht verknüpft. Laut Josias geht die Verknüpfung nicht ohne Admin (berichtet, Projekt-Memory). Folge: Projekt-Chats können nicht pushen → Weg B oder C. Lösungsweg: GitHub-Verknüpfung über Michael/Admin klären (`wissen/PROBLEME.md` P-0001).
-- Ohne Anmeldung lesbar (per `git clone`): Universal, Rundgang, Tischbuchung, IMS-werkzeuge (leer). **Nicht** lesbar: `lieferantenreklas-planung`. **UNSICHER**, ob die lesbaren Repos öffentlich sind → P-0002.
+- **Gelöst 08.12. 10:44:** GitHub verknüpft, `add_repo` mit Push klappt für alle fünf Repos. Repo-Namen werden dabei klein geschrieben geklont (z. B. `/home/claude/universal`).
+- Bis dahin: `add_repo` meldete „link your GitHub account“ → GitHub ist für das Hauptkonto nicht verknüpft. Laut Josias geht die Verknüpfung nicht ohne Admin (berichtet, Projekt-Memory). Folge: Projekt-Chats können nicht pushen → Weg B oder C. Lösungsweg: GitHub-Verknüpfung über Michael/Admin klären (`wissen/PROBLEME.md` P-0001).
+- Ohne Anmeldung lesbar (per `git clone`): Universal, Rundgang, Tischbuchung, IMS-werkzeuge (leer). **Nicht** lesbar: `lieferantenreklas-planung`. **Belegt:** Universal, Rundgang, Tischbuchung, IMS-werkzeuge sind öffentlich, Reklas privat → P-0002.
 - Standard-Branches: Rundgang `claude/upbeat-tesla-emx06l`, Tischbuchung `claude/ziel-problematiken-verstehen-vspfp6`, Universal `main`. Lieferantenreklas laut Index 19.10.: Dateien auf `claude/jolly-bohr-qz3d2j`, doppelt verschachtelt, nicht in `main`.
