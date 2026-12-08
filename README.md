@@ -1,19 +1,38 @@
-# universal
+# Universal
 
-Projektübergreifendes Gedächtnis von Josias (Technoform, Digitalisierung).
-Alles, was nicht zu genau einem Projekt-Repo gehört, landet hier.
+Projektübergreifendes Gedächtnis von Josias (Technoform, Digitalisierung) und **Wissenszentrale aller Claude-Sitzungen**: claude.ai-Chats auf Haupt- und Zweitkonto, Claude-Code-Sitzungen, Prüf-Agenten.
 
-## Was hier reinkommt
+## Für Menschen in 30 Sekunden
+- **Wer arbeitet gerade woran?** → `register/CHATS.md`
+- **Was ist der Stand eines Projekts?** → `projekte/<projekt>/STATUS.md`
+- **Was ist schon gelöst?** → `wissen/PROBLEME.md`
+- **Was wurde entschieden?** → `wissen/ENTSCHEIDUNGEN.md`
+- **Was ist heute passiert?** → `journal/`
+- **Erinnerungen / allgemeine Notizen** → `ERINNERUNGEN.md`, `NOTIZEN.md`
 
-| Datei | Inhalt |
+## Für Claude
+Zuerst `CLAUDE.md`, dann je nach Sitzungsart `START_HIER.md` (Chats), `claude-code/START.md` (Claude Code) oder `vorlagen/STARTPROMPT_ZWEITKONTO.md` (Zweitkonto).
+
+## Aufbau
+| Pfad | Inhalt |
 |---|---|
-| `ERINNERUNGEN.md` | „Erinnere mich daran …“ – offene Punkte, Dinge, die ich jemandem sagen muss |
-| `NOTIZEN.md` | Allgemeine Infos, die in allen Chats/Projekten gelten (Personen, Zuständigkeiten, Konventionen) |
+| `CLAUDE.md` | Regeln für alle Sitzungen, Schreibrechte, Wahrheitsreihenfolge |
+| `START_HIER.md` | Ablauf Start / während / Ende / lange Chats |
+| `landkarte/` | Projekte und Zusammenhänge, Zugang und Konten, Personen, Wissensquellen |
+| `rollen/` | 11 Expertenrollen (Koordinator, Consultant, Architekt, Engineer, Einsetz-Begleiter, Prüfer, Diagnose, Recherche, KI, Redaktion, Betrieb) |
+| `register/` | Chat-Register mit Sperren |
+| `board/` | Nachrichten zwischen Chats |
+| `wissen/` | Problem- und Lösungslog, Entscheidungen |
+| `projekte/` | STATUS je Projekt (eine Seite) |
+| `journal/` | Sitzungsjournale |
+| `praeferenzen/` | Wie Josias Antworten haben will |
+| `claude-code/` | Nur für Claude-Code-Sitzungen |
+| `vorlagen/` | Projektanweisung, Startprompt Zweitkonto, Übergabe, Prüfauftrag |
 
-Projektspezifisches (Formeln, Flows, Bugs) gehört weiterhin ins jeweilige Projekt-Repo:
+## Projekt-Repos
+- [Rundgang-DEV-More-App-reverse-engeneering](https://github.com/Josias-As/Rundgang-DEV-More-App-reverse-engeneering) – Rundgang-App DEV + Builder
+- [tischbuchung-app](https://github.com/Josias-As/tischbuchung-app) – Tischbuchung Desktop + Handy
+- [lieferantenreklas-planung](https://github.com/Josias-As/lieferantenreklas-planung) – Lieferantenreklas
+- [IMS-werkzeuge](https://github.com/Josias-As/IMS-werkzeuge) – IMS+/DMS: Flow-Bauskripte, Prüfskripte
 
-- [tischbuchung-app](https://github.com/Josias-As/tischbuchung-app)
-- [Rundgang-DEV-More-App-reverse-engeneering](https://github.com/Josias-As/Rundgang-DEV-More-App-reverse-engeneering)
-- [lieferantenreklas-planung](https://github.com/Josias-As/lieferantenreklas-planung)
-
-Regeln für Claude: siehe `CLAUDE.md`.
+Projektspezifisches (Formeln, Flows, Exporte) gehört ins jeweilige Projekt-Repo. Universal verweist darauf.
