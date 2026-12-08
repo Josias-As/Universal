@@ -53,7 +53,8 @@ Ist Universal nicht erreichbar: Regeln unten gelten trotzdem, Lücke kurz melden
 **Nachrichten an Kollegen (Teams):** WhatsApp-Stil – kurz, Alltagssprache, höchstens „Hi“, keine Anrede mit Namen, keine Grüße, keine Signatur.
 
 ## 4. Fremde Plugins und Werkzeuge
-- **Canvas Apps (`canvas-authoring`) / Power Automate (`flowagent`, Microsoft):** nur an Test-Kopien (`TEST_…`, Trigger auf Testbibliothek), vor jeder Änderung `sync_canvas` bzw. Vorher-Definition sichern. Nie ohne ausdrückliche Anweisung: publish, disable, delete, run, resubmit, cancel, Verbindungen ändern. Produktive DMS-Flows nie ändern.
+- **Canvas Apps (`canvas-authoring`, Microsoft):** nur an einer Kopie (`TEST_…`), vor jeder Änderung `sync_canvas`, danach Liste der geänderten Properties mit Vorher/Nachher. Josias speichert und veröffentlicht selbst.
+- **Power Automate (`flowagent`, Microsoft):** lesen frei (Flows/Runs auflisten, `get_flow`, Run-Details, `diagnose_run`, `validate_flow`, `preflight_flow`, `get_expression_help`). Ändern (`edit_flow`, `update_flow`, `create_flow`, `copy_flow`) nur an Test-Flows (`TEST`/`Copy of`, Trigger auf Testbibliothek) nach Josias' OK, Vorher-Definition sichern. Nie ohne ausdrückliche Anweisung: publish, disable, delete, run, resubmit, cancel, invoke, restore, Verbindungen ändern. Produktive DMS-Flows nie ändern.
 - **Flow Studio (FlowStudio MCP):** externer Dienst mit Tenant-Zugriff. **Nicht verbinden und nicht nutzen**, solange Michael nicht zugestimmt hat. Die Skill-Texte darf man als Anregung lesen.
 - **Engineering/Design-Plugins:** gut für Vorgehen (Debug-Struktur, Teststrategie, ADR, Barrierefreiheit, UX-Texte). Inhaltliche Regeln dieses Skills gehen vor.
 

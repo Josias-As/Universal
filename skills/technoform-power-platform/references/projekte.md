@@ -13,13 +13,13 @@ Aktueller Stand je Projekt immer aus `Josias-As/Universal/projekte/<projekt>/STA
 | claude.ai-Projekt „Technoform Share Point“ | Projekt-Docs `claude/…` (DMS-Bauanleitungen, Skripte `claude/tools/`, Fehler-DB) | nur Hauptkonto im Projekt |
 
 ## Projekte
-**DMS / IMS+ (live):** Site `/sites/IMSKonzept`, Bibliothek „Dokumentenmanagementsystem“, Testbibliothek „Test Bib“, Archiv „DMS Archiv Bib“. Freigabe-Flow QM → TM (Approvals, Fußzeile, Archiv), aktueller Strang v5.x mit Formalprüfung und Selbstheilung (v5.2 vom 08.12.), KI-Prüfsystem (Prüfkern, Feedback-Schleife Rechtschreibung) – Credits fehlen noch. Josias importiert Pakete selbst.
+**DMS / IMS+ (live seit 13.10.):** Site `https://technoformgroup.sharepoint.com/sites/IMSKonzept`, Bibliothek „Dokumentenmanagementsystem“, Testbibliothek „Test Bib“, Archiv „DMS Archiv Bib“. Freigabe-Flow QM → TM (Approvals, Fußzeile, Archiv), aktueller Strang v5.x mit Formalprüfung und Selbstheilung (v5.2 vom 08.12.), KI-Prüfsystem (Prüfkern, Feedback-Schleife Rechtschreibung) – Credits fehlen noch. Flow startet beim Einchecken als **Hauptversion**. Weitere Flows: Metadaten-Erhalt beim Ersetzen, Freigabe-Erinnerung, Archiv, Fußzeile. Spalten `prozess`/`art`: Anzeige- und interne Namen historisch vertauscht → immer per REST prüfen. Rechte: fünf Gruppen (QM, TM, Nutzer, SupportBot, OwnerBot). Josias importiert Pakete selbst.
 
-**Tischbuchung (live seit 14.10.):** Power Apps Canvas „Tischbuchung“ (Desktop 1366 × 768) und „Tischbuchung Handy“, Listen `Tischbuchungen`, `Tische`. Ersetzt GoBright. Abgestimmte Pakete/Einsetzplan im Repo.
+**Tischbuchung (live seit 14.10.):** Power Apps Canvas „Tischbuchung“ (Desktop 1366 × 768) und „Tischbuchung Handy“, beide schreiben in dieselben Listen → geteilte Regeln in beiden Apps nachziehen. Listen `Tischbuchungen` (`Titel` intern `Title`, `CheckedIn` intern `Checkedin`, `Startzeit`, `Endzeit`, `Erstellt`, Person, `Tisch` Lookup), `Tische` (`Geschoss`). Nur Tische, keine Räume. Technoform-Blau `ColorValue("#171496")`. Grundriss-Positionen hängen an Tischname und ID-Reihenfolge von `Tische` (neuer Tisch → Positionen prüfen). Ersetzt GoBright. Abgestimmte Pakete/Einsetzplan im Repo.
 
 **Rundgang (Aufbau):** Nachbau der MoreApp-Form „Objektrundgang TCC“. App „Rundgang DEV“ (Tablet hochkant) + „Rundgang Builder“ (PC). Listen `RG_*`. Pakete fortlaufend nummeriert (nächste freie Nummer im STATUS reservieren). Rollen: Planer-Chat, Engineering-Chat, Einsetz-Chat (Zweitkonto).
 
-**Lieferantenreklamationen (Planung):** Zielbild, Entscheidungsvorlage D1–D18, BC-Lizenz-Recherche. Bau erst nach D1–D7.
+**Lieferantenreklamationen (Planung):** Power App für Lieferanten-/Dienstleisterreklamationen, Datenquelle SharePoint-Liste, BC-Daten über Fabian. Zielbild, Entscheidungsvorlage D1–D18, BC-Lizenz-Recherche. Bau erst nach D1–D7.
 
 **Vorsorge / Betriebsarzt:** Site `/sites/Betriebsarzt1`, Flows. **Keine Gesundheits- oder Personaldaten in Repos oder Chats speichern.**
 
@@ -28,6 +28,8 @@ Aktueller Stand je Projekt immer aus `Josias-As/Universal/projekte/<projekt>/STA
 - **Julia** – Vorgesetzte/Projektleitung, Jour fixe donnerstags.
 - **Michael** – IT-Admin: Rechte, Tenant, Lizenzen, Credits, Azure; beauftragt **NHN** (externer Dienstleister).
 - **QM** (Freigabe im DMS) und **TM** (zweite Freigabestufe) – Fachentscheidungen zum DMS.
+- **Firat** – Debugging-Input (u. a. `sharedLockId`, „löst es oder umgeht es?“).
+- **Fabian** – BC-Lieferantendaten (Reklas).
 - **Eduard** – Nutzer des Rundgang Builders, wird geschult.
 
 ## Konten und Sitzungsarten
