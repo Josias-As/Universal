@@ -10,6 +10,7 @@ Status: `aktiv` · `pausiert` (kommt wieder) · `abgeschlossen` · `verwaist` (s
 | ID | Konto/Art | Projekt | Rolle(n) | Status | Fokus (ein Satz) | Sperrt | Journal | Link | Update |
 |---|---|---|---|---|---|---|---|---|---|
 | H-CH-261208-VERBUND | H / CH | alle (Struktur) | KOO, ARC | abgeschlossen | Wissenszentrale, Rollen, Register, Projektanweisung und Claude-Code-Bereich aufgebaut | – | `journal/2026-12/2026-12-08_H-CH-261208-VERBUND.md` | – | 2026-12-08 |
+| H-CH-261214-RG-P41-FLOW | H / CH | Rundgang | ENG | aktiv | Flow „RG Mangel Teams-Aufgabe“ (Paket 41, Schritt 4) als Importpaket bauen | Flow RG Mangel Teams-Aufgabe | `journal/2026-12/2026-12-14_H-CH-261214-RG-P41-FLOW.md` | – | 2026-12-14 |
 
 ## Altbestand (vor dem 08.12.2026, ohne ID – nur zur Orientierung)
 Aus Repos und Projekt-Docs zusammengetragen. Wer einen dieser Chats fortsetzt, vergibt ihm eine ID und trägt ihn oben ein.
