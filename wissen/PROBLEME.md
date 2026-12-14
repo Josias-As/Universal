@@ -121,3 +121,11 @@ Vorlage
 - **Lösung:** Trigger-Parallelität 2, Blöcke mit Wartezeit, Last vorher abschätzen.
 - **Beleg:** berichtet, RETRO 04.12.
 - **Stichwörter:** Drosselung, throttling, Massenlauf, Parallelität
+
+### P-0014 · Selbst erzeugtes Flow-Importpaket: Ressourcen-ID der Flows = Ordnername = assetPaths · Power Automate · Regel (geschlussfolgert)
+- **Symptom:** (vorbeugend, 14.12.) Prüf-Agent fand im per Skript gebauten Legacy-Paket P41 abweichende IDs zwischen `manifest.json` (Ressourcenschlüssel) und `Microsoft.Flow/flows/<id>/` bzw. `assetPaths`.
+- **Ursache:** In 5/5 echten Exporten (GitHub) sind die drei gleich; Importer-Zuordnung nicht dokumentiert.
+- **Lösung:** Gleiche ID verwenden (`Rundgang/werkzeuge/flow_p41.py`, `R_FLOW = FLOW_ID`).
+- **Beleg:** `Rundgang/arbeit/2026-12-14_Abschlussplan/P41_Flow_Import/pruefung_unabhaengig.md` H1. Echter Import noch offen.
+- **Regel:** Flow-Pakete ohne Vorlage-Export: Ressourcenschlüssel des Flows = Ordnername = assetPaths. Schleifenschutz über eine Merker-Spalte vor dem Einschalten per REST prüfen (Name, Datum mit Uhrzeit).
+- **Stichwörter:** Paket importieren, Legacy, manifest, Flow bauen per Skript, Endlosschleife, Triggerbedingung

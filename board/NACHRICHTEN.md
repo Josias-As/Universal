@@ -41,3 +41,8 @@ Vorlage
 **Betreff:** Pakete 36–41 bauen (Abschluss Rundgang vor Go-live 01.01.2027)
 **Inhalt:** Auftrag mit Reihenfolge, Klärungen von Josias und Inbetriebnahme: Repo `Rundgang-DEV-More-App-reverse-engeneering`, `arbeit/2026-12-14_Abschlussplan/AUFTRAG_PAKETE_36-41.md`. Vor dem Bau frische Exporte beider Apps anfordern. Josias will so viel wie möglich heute (14.12.).
 **Antwort/Ergebnis:** –
+
+### N-261214-02 · von H-CH-261214-RG-P41-FLOW → an Projekt:Rundgang, Einsetz-Chat · Status: offen
+**Betreff:** P41 Flow als Importpaket statt Handbau
+**Inhalt:** Rundgang-Repo `arbeit/2026-12-14_Abschlussplan/P41_Flow_Import/` (`RG_Mangel_Teams-Aufgabe_P41.zip`, `ANLEITUNG_Import.md`, `pruefung_unabhaengig.md`). Ersetzt den Handbau nach `P41_Flow.html` (bleibt als Rückfall). Vor dem Einschalten Vorab-Prüfung 0 (REST, 5 Spalten). Nach Import + T1–T10 bitte `status/EINSETZ_STATUS.md` Zeile 41 nachziehen.
+**Antwort/Ergebnis:** –
