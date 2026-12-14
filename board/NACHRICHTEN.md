@@ -36,3 +36,8 @@ Vorlage
 **Betreff:** GitHub-Verknüpfung und Sichtbarkeit der Repos klären
 **Inhalt:** (1) `add_repo` scheitert im Hauptkonto („link your GitHub account“) → kein Push aus Projekt-Chats. Mit Michael klären, ob die Verknüpfung erlaubt werden kann (P-0001). (2) Universal, Rundgang und Tischbuchung waren ohne Anmeldung lesbar und enthalten interne Daten (SharePoint-URLs, GUIDs, Namen von Kollegen, App-Exporte). Prüfen, ob sie öffentlich sind, und ggf. auf privat stellen – das geht aber erst sinnvoll, wenn (1) gelöst ist, sonst können Chats sie nicht mehr lesen (P-0002).
 **Antwort/Ergebnis:** 08.12. 10:44: (1) gelöst, GitHub verknüpft. (2) belegt: vier Repos öffentlich, nur Reklas privat. **Offen: Josias stellt Universal, Rundgang, Tischbuchung, IMS-werkzeuge auf privat.**
+
+### N-261214-01 · von EINSETZ-RUNDGANG → an Projekt:Rundgang, Analyse-Chat · Status: offen
+**Betreff:** Pakete 36–41 bauen (Abschluss Rundgang vor Go-live 01.01.2027)
+**Inhalt:** Auftrag mit Reihenfolge, Klärungen von Josias und Inbetriebnahme: Repo `Rundgang-DEV-More-App-reverse-engeneering`, `arbeit/2026-12-14_Abschlussplan/AUFTRAG_PAKETE_36-41.md`. Vor dem Bau frische Exporte beider Apps anfordern. Josias will so viel wie möglich heute (14.12.).
+**Antwort/Ergebnis:** –
