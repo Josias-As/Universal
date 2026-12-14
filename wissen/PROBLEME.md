@@ -129,3 +129,11 @@ Vorlage
 - **Beleg:** `Rundgang/arbeit/2026-12-14_Abschlussplan/P41_Flow_Import/pruefung_unabhaengig.md` H1. Echter Import noch offen.
 - **Regel:** Flow-Pakete ohne Vorlage-Export: Ressourcenschlüssel des Flows = Ordnername = assetPaths. Schleifenschutz über eine Merker-Spalte vor dem Einschalten per REST prüfen (Name, Datum mit Uhrzeit).
 - **Stichwörter:** Paket importieren, Legacy, manifest, Flow bauen per Skript, Endlosschleife, Triggerbedingung
+
+### P-0015 · Flow-Paketimport scheitert: Teams „Unauthorized“ bzw. „WorkflowOperationParametersExtraParameter item/<Spalte>“ · Power Automate · gelöst
+- **Symptom:** (1) `MultipleErrorsOccurred … API 'teams' operation 'GetUnifiedActionSchema' … Unauthorized … Kein Clientzertifikat oder Autorisierungsheader`. (2) `WorkflowOperationParametersExtraParameter … parameter 'item/AufgabeKarteAm'`.
+- **Ursache:** (1) Im Import gewählte Teams-Verbindung nicht angemeldet (belegt: nach neuer Verbindung weg). (2a) Spalten fehlten in `RG_Maengel`, obwohl EINSETZ_STATUS sie als angelegt führte (belegt, REST). (2b) Direkt nach dem Anlegen kam derselbe Fehler noch einmal; ~20 Min später ging der Import durch → Connector-Schema zwischengespeichert (geschlussfolgert).
+- **Lösung:** Verbindungen vorher unter Connections neu anlegen und im Import „Select during import“ wählen; Spalten per REST prüfen; nach neuem Anlegen ~15–20 Min warten (Test: „Update item“ in einem Wegwerf-Flow zeigt die Felder).
+- **Beleg:** Journal `2026-12-14_H-CH-261214-RG-P41-FLOW`, Paket `Rundgang/arbeit/2026-12-14_Abschlussplan/P41_Flow_Import/`.
+- **Regel:** Vor einem Flow-Import, der neue Spalten schreibt: REST-Prüfung der Spalten, Verbindungen vorher anlegen, gemeldete Einsetz-Stände am System prüfen.
+- **Stichwörter:** Import, Paket importieren, Teams, Unauthorized, GetUnifiedActionSchema, WorkflowOperationParametersExtraParameter, neue Spalte, Cache
